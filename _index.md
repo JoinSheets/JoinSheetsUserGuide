@@ -10,14 +10,15 @@ the pop-up panels, and the status bar at the bottom of the window.
 {{< mermaid >}}
 %%{init: {'block': {'padding': 40}}}%%
 block-beta
-columns 3
-D("Data") F("Fields") T("Table")
+columns 2
+T("Table"):2
+D("Data") F("Fields")
 D --> F
 F --> D
-F --> T
-T --> F
 D --> T
 T --> D
+F --> T
+T --> F
 classDef stage fill:#f2f5f7,stroke:#141010,stroke-width:2px,color:#141010
 class D,F,T stage
 {{< /mermaid >}}
